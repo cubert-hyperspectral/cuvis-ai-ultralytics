@@ -49,4 +49,10 @@ For the original upstream Ultralytics README, see [README_ORIGINAL.md](README_OR
 
 ---
 
-See [LICENSE](LICENSE) for repository licensing details.
+## Licence
+
+This repository is a fork of Ultralytics and is licensed under AGPL-3.0, like Ultralytics itself
+(see [LICENSE](LICENSE)). The YOLO weights the nodes load come from Ultralytics under the same terms.
+A closed-source product that uses these nodes, for example a CuvisNEXT pipeline that lists the
+`ultralytics` plugin, needs an Ultralytics Enterprise licence (https://www.ultralytics.com/license)
+or has to meet the AGPL-3.0 terms. The palette summary of every node says so.

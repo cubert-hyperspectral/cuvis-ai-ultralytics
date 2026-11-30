@@ -9,7 +9,7 @@ from cuvis_ai_schemas.pipeline import PortSpec
 
 
 class YOLOPostprocess(Node):
-    """Ultralytics NMS + box scaling postprocess for YOLO raw tensors."""
+    """Ultralytics NMS + box scaling postprocess for YOLO raw tensors. AGPL-3.0; closed-source products need an Ultralytics Enterprise licence."""
 
     _category = NodeCategory.TRANSFORM
     _tags = frozenset(
