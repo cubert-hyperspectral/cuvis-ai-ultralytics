@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Security: soupsieve 4.1.3 (was 2.10) for CVE-2026-126190, CVE-2026-126191 and CVE-2026-126193. Every fixed soupsieve release needs Python 3.11.5 or newer, so the lock keeps 2.10 for 3.11.0 to 3.11.4 and resolves 4.1.3 from 3.11.5 on; CI runs a newer 3.11. Only `uv.lock` changed.
 - The palette summaries of `YOLOPreprocess`, `YOLO26Detection` and `YOLOPostprocess` (the first docstring line, which `emit_metadata` copies into the manifest's `doc_summary`) state the licence: AGPL-3.0, and closed-source products need an Ultralytics Enterprise licence. The README has a Licence section that says the same.
 - Security: the locked environment is refreshed for the advisories published since 0.1.5: aiohttp 3.14.5, certifi 2026.10.23, filelock 4.2.7, fsspec 2026.9.0, gitpython 3.2.1, hydra-core 1.3.8, msgpack 1.2.4, multidict 7.2.1, pillow 13.0.0 and urllib3 2.8.0 (streamlit follows to 1.66.1 under the solutions extra, which drops tornado). Ignored with a comment in CI next to the two existing entries: setuptools GHSA-xmj3-9gf7-h52w (fixed in 84.1.0, capped at 81 by the export and solutions extras; the flaw sits in the legacy egg install of a crafted wheel on Windows).
 
