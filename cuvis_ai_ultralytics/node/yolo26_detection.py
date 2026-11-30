@@ -10,7 +10,7 @@ from loguru import logger
 
 
 class YOLO26Detection(Node):
-    """Run YOLO26 raw tensor inference on a stride-aligned CHW RGB batch.
+    """Run YOLO26 raw tensor inference on a stride-aligned CHW RGB batch. AGPL-3.0; closed-source products need an Ultralytics Enterprise licence.
 
     Expects input from :class:`YOLOPreprocess`: a channel-first RGB tensor
     whose spatial dimensions are already stride-aligned and padded.  The node

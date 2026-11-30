@@ -12,7 +12,7 @@ from loguru import logger
 
 
 class YOLOPreprocess(Node):
-    """Convert RGB images to stride-aligned channel-first tensors for YOLO.
+    """Convert RGB images to stride-aligned channel-first tensors for YOLO. AGPL-3.0; closed-source products need an Ultralytics Enterprise licence.
 
     Handles the full letterbox pipeline: HWC RGB [0,1] to CHW RGB [0,1],
     proportional resize, grey-padding at 114/255 on the remaining borders.
