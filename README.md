@@ -13,10 +13,10 @@ CUVIS.AI is split across multiple repositories:
 
 | Repository | Role |
 |---|---|
-| [cuvis-ai-core](https://github.com/cubert-hyperspectral/cuvis-ai-core) | Framework — base `Node` class, pipeline orchestration, services, and plugin system |
-| [cuvis-ai-schemas](https://github.com/cubert-hyperspectral/cuvis-ai-schemas) | Shared schema definitions and generated types |
-| [cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai) | Node catalog and end-user pipeline examples |
-| **cuvis-ai-ultralytics** (this repo) | Ultralytics plugin — CUVIS.AI nodes for YOLO26 object detection |
+| [`cuvis-ai-core`](https://github.com/cubert-hyperspectral/cuvis-ai-core) | Framework — base `Node` class, pipeline orchestration, services, and plugin system |
+| [`cuvis-ai-schemas`](https://github.com/cubert-hyperspectral/cuvis-ai-schemas) | Shared schema definitions and generated types |
+| [`cuvis-ai`](https://github.com/cubert-hyperspectral/cuvis-ai) | Node catalog and end-user pipeline examples |
+| **`cuvis-ai-ultralytics`** (this repo) | Ultralytics plugin — CUVIS.AI nodes for YOLO26 object detection |
 
 ## Nodes
 
@@ -36,7 +36,7 @@ cd cuvis-ai-ultralytics
 uv sync --all-extras
 ```
 
-For CUVIS.AI usage examples, see the YOLO + DeepEIoU tracking pipelines in [cuvis-ai](https://github.com/cubert-hyperspectral/cuvis-ai/tree/main/examples/object_tracking/deepeiou).
+For CUVIS.AI usage examples, see the YOLO + DeepEIoU tracking pipelines in [`cuvis-ai`](https://github.com/cubert-hyperspectral/cuvis-ai/tree/main/examples/object_tracking/deepeiou).
 
 For the original upstream Ultralytics README, see [README_ORIGINAL.md](README_ORIGINAL.md). For plugin-specific technical details, see [README_TECHNICAL.md](README_TECHNICAL.md).
 
